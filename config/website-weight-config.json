@@ -1,0 +1,10 @@
+{
+  "wikipedia.org": 1.0,
+  "arxiv.org": 0.95,
+  "github.com": 0.9,
+  "stackoverflow.com": 0.85,
+  "medium.com": 0.5,
+  "reddit.com": 0.3,
+  "twitter.com": 0.2,
+  "x.com": 0.2
+}

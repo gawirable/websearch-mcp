@@ -1,0 +1,54 @@
+{
+  "name": "websearch-mcp",
+  "version": "1.0.0",
+  "description": "Self-hosted MCP server for deep internet research — web search, page scraping, Python sandbox, and search suggestions. No API keys required.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "websearch-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run --pool=forks --poolOptions.forks.singleFork",
+    "test:watch": "vitest",
+    "lint": "eslint src tests --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "web-search",
+    "deep-research",
+    "searxng",
+    "playwright",
+    "python-sandbox",
+    "docker"
+  ],
+  "author": "gawirable",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "@mozilla/readability": "^0.6.0",
+    "async-mutex": "^0.5.0",
+    "dockerode": "^5.0.0",
+    "jsdom": "^29.1.1",
+    "playwright": "^1.60.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/dockerode": "^4.0.1",
+    "@types/jsdom": "^28.0.3",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.60.1",
+    "@typescript-eslint/parser": "^8.60.1",
+    "eslint": "^9.39.4",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
